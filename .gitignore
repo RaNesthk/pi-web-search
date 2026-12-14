@@ -1,0 +1,3 @@
+# Dependencies and the ddgs virtualenv are regenerated, never committed.
+node_modules/
+.venv/

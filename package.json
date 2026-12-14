@@ -1,0 +1,8 @@
+{
+  "name": "pi-web-search",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "htmlparser2": "^9.1.0"
+  }
+}
