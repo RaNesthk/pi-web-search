@@ -1,5 +1,7 @@
 # web-search extension
 
+> This plugin is created by Qwen 4 35B A3B.
+
 Two tools: `web_search` and `web_fetch`.
 
 ## Search providers
